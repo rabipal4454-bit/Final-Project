@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+ <html>
+  <head>
+    <link href="https://fonts.googleapis.com/css2?  " rel="stylesheet">
+       <title>NEPAL PROJECT FINAL</title>
+  <style>
+
+
+*{ margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+background: #0b0d17; 
+color: white; 
+font-family: 'Poppins', sans-serif; 
+overflow-x: hidden;
+}
+
+
+ .hero-div {
+height: 100vh;
+background: linear-gradient(rgba(0,0,0,0.5), #0b0d17), url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?q=80&w=2070');
+background-size: cover;
+background-position: center;
+background-attachment: fixed; 
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+
+ .hero-div h1 {
+font-family: 'Playfair Display', serif;
+font-size: 80px;
+letter-spacing: 8px;
+}
+
+ .btn1 {
+border: 2px solid white;
+padding: 10px 30px;
+color: white;
+text-decoration: none;
+font-weight: bold;
+margin-top: 20px;
+transition: 0.5s;
+}
+ .btn1:hover { background: white; color: black; }
+
+
+ .main-container { padding: 80px 50px; }
+
+ .heading-style {
+text-align: center;
+margin-bottom: 40px;
+font-family: 'Playfair Display', serif;
+font-size: 40px;
+}
+
+.flex-holder {
+display: flex;
+justify-content: center;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+
+.box-type-a {
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255,255,255,0.2);
+width: 320px;
+padding: 20px;
+border-radius: 20px;
+text-align: center;
+transition: 0.3s;
+}
+
+.box-type-a:hover {
+transform: translateY(-10px);
+background: rgba(255, 255, 255, 0.2);
+}
+
+.box-type-a img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+border-radius: 15px;
+margin-bottom: 15px;
+}
+
+
+.special-bg {
+    background: url('https://images.unsplash.com/photo-1526402978125-f1d6df913092?q=80&w=2070');
+background-size: cover;
+background-attachment: fixed;
+padding: 100px 20px;
+position: relative;
+}
+
+.overlay {
+background: rgba(0,0,0,0.7);
+padding: 40px;
+border-radius: 20px;
+}
+
+
+.member-dot {
+width: 70px; height: 70px;
+background: #e63946;
+border-radius: 50%;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+margin: 10px;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div style="position: absolute; width: 100%; padding: 30px; display: flex; justify-content: space-around; z-index: 100;">
+<div style="font-size: 25px; font-weight: bold; letter-spacing: 3px;">NEPAL</div>
+<div style="word-spacing: 15px;">HOME DESTINATIONS EXPERIENCE CONTACT</div>
+</div>
+
+<div class="hero-div">
+<p style="letter-spacing: 5px;">WELCOME TO THE PEAK</p>
+<h1>HIMALAYAS</h1>
+<a href="#places" class="btn1">EXPLORE NOW</a>
+</div>
+
+<div class="main-container" id="places">
+<div class="heading-style">
+<h2>Must Visit Places</h2>
+<div style="width: 50px; height: 3px; background: red; margin: 10px auto;"></div>
+</div>
+
+<div class="flex-holder">
+<div class="box-type-a">
+
+
+
+     <img src="https://bravehearttreks.com/wp-content/uploads/2018/09/everest-base-camp-trekking.jpg? w=600">
+<h3 style="color: #4db8ff;">Everest Region</h3>
+<p>The highest point on earth. Experience the mountain life and Sherpa culture.</p>
+</div>
+
+<div class="box-type-a">
+    <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/06/fe/98/72.jpg?w=600">
+<h3 style="color: #4db8ff;">Phewa Lake</h3>
+<p>Beautiful boating and paragliding in Pokhara valley. Very peaceful place.</p>
+</div>
+
+<div class="box-type-a">
+    <img src="https://cms.holidaystonepal.in/media/Blogs/Pashupatinath-Temple-Photos/Pashupatinath-Temple.png?w=600">
+<h3 style="color: #4db8ff;">Holy Sites</h3>
+<p>Ancient temples like Boudha and Pashupatinath are very famous in Nepal.</p>
+</div>
+</div>
+</div>
+
+<div class="special-bg">
+   <center>
+ <div class="overlay">
+     <h2 style="font-size: 35px; margin-bottom: 20px;">Nepalese Local Specialty</h2>
+  <div class="flex-holder">
+    <div class="box-type-a" style="border: 1px solid red;">
+         <h3>Himalayan Tea</h3>
+<p>We produce the best tea in the world from Ilam and Dhankuta hills.</p>
+</div>
+  <div class="box-type-a" style="border: 1px solid red;">
+         <h3>Handicrafts</h3>
+<p>Hand-made Thangka paintings and copper singing bowls from local shops.</p>
+  </div>
+    </div>
+</div>
+</center>
+</div>
+
+<div style="padding: 60px; text-align: center; background: #0b0d17;">
+<h2 style="margin-bottom: 30px;">OUR PROJECT GROUP</h2>
+<div class="member-dot">1</div>
+<div class="member-dot">2</div>
+<div class="member-dot">3</div>
+<div class="member-dot">4</div>
+<p style="margin-top: 15px; color: #888;">Group Members: Four <br>Rabi Pal (M25W7624) <br>Sabina Pandey (M25W7590) <br>Biseawori Airi (M25W7681) <br>Santosh Ghimire (M25W7676) <br></p>
+</div>
+
+<footer style="padding: 20px; text-align: center; border-top: 1px solid #333; font-size: 12px;">
+<p>&copy; 2026 VISIT NEPAL PROJECT - FOR FINAL SUBMISSION</p>
+</footer>
+
+</body>
+</html>
